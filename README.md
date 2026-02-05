@@ -1,59 +1,119 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# AloeXpert - Aloe Vera Expert System & AI Assistant 🌱
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+![AloeXpert Banner](public/assets/img/banner-placeholder.png)
 
-## About Laravel
+> _Note: Ganti path gambar di atas dengan screenshot halaman Home projectmu nanti._
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+**AloeXpert** adalah Sistem Pakar berbasis web yang dirancang untuk mendiagnosis penyakit pada tanaman Lidah Buaya (_Aloe Vera_) menggunakan metode **Certainty Factor (CF)**. Sistem ini juga dilengkapi dengan **Aloe AI**, asisten cerdas berbasis Generative AI (Ollama/Mixtral) untuk konsultasi perawatan tanaman secara interaktif.
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+Project ini dikembangkan sebagai bagian dari Studi Kasus/Kerja Praktek di **Universitas Janabadra**.
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+---
 
-## Learning Laravel
+## 🚀 Fitur Utama
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+### 🧠 1. Sistem Pakar (Aloe Insight)
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+- **Metode Certainty Factor:** Mendiagnosis masalah tanaman (Kekurangan Nutrisi, Hama, Kelebihan Air, dll) berdasarkan gejala yang dipilih user beserta tingkat keyakinannya.
+- **Rule-Based Engine:** Menggunakan basis pengetahuan dinamis yang dapat dikelola oleh pakar/admin.
+- **Hasil Detail:** Memberikan persentase keyakinan, penyebab, dan solusi penanganan.
 
-## Laravel Sponsors
+### 🤖 2. Aloe AI (Smart Assistant)
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+- **Local LLM Integration:** Terintegrasi dengan **Ollama (Model Mixtral)** yang berjalan di server lokal.
+- **Context Aware:** AI diprogram dengan _system prompt_ khusus sebagai ahli agrikultur untuk menjawab pertanyaan seputar budidaya Aloe Vera.
+- **Privacy Focused:** Data chat diproses secara lokal tanpa dikirim ke cloud public API.
 
-### Premium Partners
+### 🛠 3. Manajemen Admin
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+- **Dashboard Analitik:** Statistik penggunaan sistem dan penyakit yang sering muncul.
+- **Dynamic Knowledge Base:** Admin bisa menambah/edit Penyakit, Gejala, dan Rules (Aturan CF) tanpa menyentuh kodingan.
+- **User Management:** Pengelolaan role user dan admin.
 
-## Contributing
+---
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+## 🛠️ Tech Stack
 
-## Code of Conduct
+Project ini dibangun menggunakan teknologi modern:
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+- **Backend Framework:** Laravel 11 (PHP)
+- **Database:** MySQL / MariaDB
+- **Frontend:** Blade Templating, Tailwind CSS / Bootstrap (sesuaikan), JavaScript
+- **AI Engine:** [Ollama](https://ollama.com/) (Running locally)
+- **Web Server:** Nginx (Deployment target: Fedora/Linux Server)
 
-## Security Vulnerabilities
+---
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+## ⚙️ Instalasi & Setup (Local Development)
 
-## License
+Ikuti langkah ini untuk menjalankan project di komputer lokal:
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+### Prasyarat
+
+- PHP >= 8.2
+- Composer
+- MySQL
+- Node.js & NPM
+- **Ollama** (Wajib install untuk fitur Chat AI)
+
+### Langkah-langkah
+
+1.  **Clone Repository**
+
+    ```bash
+    git clone [https://github.com/TofuCrust/aloexpert.git](https://github.com/TofuCrust/aloexpert.git)
+    cd aloexpert
+    ```
+
+2.  **Install Dependencies**
+
+    ```bash
+    composer install
+    npm install && npm run build
+    ```
+
+3.  **Konfigurasi Environment**
+    Duplikat file `.env.example` menjadi `.env` dan atur database:
+
+    ```bash
+    cp .env.example .env
+    php artisan key:generate
+    ```
+
+    _Edit file `.env` dan sesuaikan `DB_DATABASE`, `DB_USERNAME`, dll._
+
+4.  **Database Migration & Seeding**
+
+    ```bash
+    php artisan migrate --seed
+    ```
+
+5.  **Setup AI (Ollama)**
+    Pastikan Ollama sudah berjalan di background. Default URL di controller biasanya `http://localhost:11434`.
+
+    ```bash
+    ollama pull mixtral
+    # Atau sesuaikan model yang dipakai di controller
+    ```
+
+6.  **Jalankan Server**
+    ```bash
+    php artisan serve
+    ```
+    Buka `http://localhost:8000` di browser.
+
+---
+
+## 👨‍💻 Tim Pengembang
+
+Project ini disusun oleh Mahasiswa **Informatics Engineering - Universitas Janabadra (2026)**:
+
+- **Muhammad Fuad** (Ketua / Backend & AI Engineer)
+- **Calvin Joshua Saputra** (Frontend & UI/UX)
+- **Mahendra Anggitya Darmawan** (Data Research & Documentation)
+
+---
+
+## 📄 Lisensi
+
+Project ini bersifat open-source di bawah lisensi [MIT](https://opensource.org/licenses/MIT).
