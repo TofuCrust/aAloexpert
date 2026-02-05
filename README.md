@@ -1,9 +1,5 @@
 # AloeXpert - Aloe Vera Expert System & AI Assistant 🌱
 
-![AloeXpert Banner](public/assets/img/banner-placeholder.png)
-
-> _Note: Ganti path gambar di atas dengan screenshot halaman Home projectmu nanti._
-
 **AloeXpert** adalah Sistem Pakar berbasis web yang dirancang untuk mendiagnosis penyakit pada tanaman Lidah Buaya (_Aloe Vera_) menggunakan metode **Certainty Factor (CF)**. Sistem ini juga dilengkapi dengan **Aloe AI**, asisten cerdas berbasis Generative AI (Ollama/Mixtral) untuk konsultasi perawatan tanaman secara interaktif.
 
 Project ini dikembangkan sebagai bagian dari Studi Kasus/Kerja Praktek di **Universitas Janabadra**.
